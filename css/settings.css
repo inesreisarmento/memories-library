@@ -1,0 +1,97 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.settings-container {
+    max-width: 600px;
+    width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #3a66b0;
+}
+
+.settings-form label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.settings-form input[type="text"],
+.settings-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.settings-form button {
+    margin-top: 30px;
+    width: 100%;
+    background-color: #3a66b0;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.settings-form button:hover {
+    background-color: #2e4d8a;
+}
+
+.avatar-selection {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.avatar-selection label {
+    cursor: pointer;
+}
+
+.avatar-img {
+    width: 60px;
+    height: auto;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    transition: transform 0.2s ease-in-out;
+}
+
+input[type="radio"]:checked + .avatar-img {
+    transform: scale(1.1);
+    border-color: #3a66b0;
+}
+
+.success-message {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    display: block;
+    margin-top: 30px;
+    text-align: center;
+    color: #3a66b0;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}

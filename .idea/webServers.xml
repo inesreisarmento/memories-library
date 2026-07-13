@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="a2e972ba-6d6f-459b-8836-47c7678c136c" name="DEI" url="memorieslibrary.dei.uc.pt">
+        <fileTransfer accessType="SFTP" host="web4.dei.uc.pt" port="22" sshConfigId="003fc9ea-42aa-4ae8-b490-976da4aee855" sshConfig="DEI">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

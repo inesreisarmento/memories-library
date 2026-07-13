@@ -1,0 +1,36 @@
+{
+    "users": {
+        "1": {
+            "id": 1,
+            "username": "User1",
+            "password": "$2y$12$1HFVpqnxMbRDVwDquHmVFeU.4ogk5cMTF6g5ZQG35GENVnNGEdLM2",
+            "avatar": "images\/avatar5.png"
+        }
+    },
+    "memories": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "title": "Happy Memory",
+            "description": "I was so happy here OMG!",
+            "type": "joy",
+            "media_path": "uploads\/6a512e2b5aa47_6ea38991.jpg"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "title": "Blues",
+            "description": "This is a blue memory for me.",
+            "type": "sadness",
+            "media_path": "uploads\/6a51377b75339_d61ff8ea.jpg"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "title": "Yei",
+            "description": "I love nature and jumping.",
+            "type": "joy",
+            "media_path": "uploads\/6a5137c063817_a0ece120.jpg"
+        }
+    ]
+}

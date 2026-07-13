@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" host="web4.dei.uc.pt" id="003fc9ea-42aa-4ae8-b490-976da4aee855" port="22" customName="DEI" nameFormat="CUSTOM" username="mariatovar" useOpenSSHConfig="true">
+        <option name="customName" value="DEI" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>
